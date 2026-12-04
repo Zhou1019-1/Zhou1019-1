@@ -84,6 +84,16 @@
 
 <!-- REPOS:END -->
 
+## 💬 留言板 · Guestbook
+
+> ✍️ **[点这里留言 · Leave a message](https://github.com/Zhou1019-1/Zhou1019-1/discussions/1)**（留言自动同步到此处 · synced here automatically）
+
+<!-- GUESTBOOK:START -->
+
+> 还没有留言，来抢沙发～ · No messages yet — be the first!
+
+<!-- GUESTBOOK:END -->
+
 ## 🤝 参与共建 · Contributing
 
 - 🐛 Bug 反馈 / 💡 功能建议 → [Issues](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Windows/issues)<br>Bug reports and feature requests are welcome

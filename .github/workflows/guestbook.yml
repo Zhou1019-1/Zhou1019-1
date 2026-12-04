@@ -1,0 +1,77 @@
+name: 同步留言板到 README
+
+on:
+  discussion_comment:
+    types: [created]
+  schedule:
+    # 每天 UTC 16:31（北京时间 00:31）兜底全量同步
+    - cron: "31 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    # 评论事件只响应留言板 #1，其它讨论不触发
+    if: ${{ github.event_name != 'discussion_comment' || github.event.discussion.number == 1 }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const query = `query {
+              repository(owner: "Zhou1019-1", name: "Zhou1019-1") {
+                discussion(number: 1) {
+                  comments(first: 100) {
+                    nodes { author { login avatarUrl url } createdAt body }
+                  }
+                }
+              }
+            }`;
+            const result = await github.graphql(query);
+            const nodes = result.repository.discussion.comments.nodes || [];
+            // 最新留言在前，最多展示 20 条
+            const items = nodes.slice(-20).reverse();
+            let block;
+            if (items.length === 0) {
+              block = '> 还没有留言，来抢沙发～ · No messages yet — be the first!';
+            } else {
+              const rows = items.map(c => {
+                const login = c.author ? c.author.login : 'ghost';
+                const url = c.author ? c.author.url : 'https://github.com';
+                const avatar = c.author ? c.author.avatarUrl + '&s=40' : '';
+                const date = c.createdAt.slice(0, 10);
+                const text = c.body
+                  .replace(/\|/g, '\\|')
+                  .replace(/\r?\n/g, ' ')
+                  .trim()
+                  .slice(0, 120);
+                const img = avatar ? `![avatar](${avatar}) ` : '';
+                return `| ${img}[@${login}](${url}) | ${date} | ${text} |`;
+              });
+              block = [
+                '| 访客 Visitor | 日期 Date | 留言 Message |',
+                '| --- | --- | --- |',
+                ...rows,
+              ].join('\n');
+            }
+            const file = 'README.md';
+            const md = fs.readFileSync(file, 'utf8');
+            const START = '<!-- GUESTBOOK:START -->';
+            const END = '<!-- GUESTBOOK:END -->';
+            const re = new RegExp(START + '[\\s\\S]*?' + END);
+            if (!re.test(md)) throw new Error('README 缺少 GUESTBOOK 标记');
+            fs.writeFileSync(file, md.replace(re, START + '\n\n' + block + '\n\n' + END));
+            console.log(`已同步 ${items.length} 条留言`);
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: 同步留言板 [skip ci]"
+          git push
