@@ -67,20 +67,20 @@
 | 仓库 | 简介 | 语言 | Star |
 | --- | --- | --- | --- |
 | [spek-lossless-detector](https://github.com/Zhou1019-1/spek-lossless-detector) | Spek频谱图无损检测 | TypeScript | ⭐ 2 |
-| [UltraMusicTestTool](https://github.com/Zhou1019-1/UltraMusicTestTool) | — | Python | ⭐ 1 |
-| [Squidward-Technic-Spek-S-](https://github.com/Zhou1019-1/Squidward-Technic-Spek-S-) | — | Python | ⭐ 1 |
-| [Invincible-Squidward-Fusion-Edition-Analysis-Plugin](https://github.com/Zhou1019-1/Invincible-Squidward-Fusion-Edition-Analysis-Plugin) | — | Python | ⭐ 1 |
-| [PCM-DSDtoolNEW-byJackZhou](https://github.com/Zhou1019-1/PCM-DSDtoolNEW-byJackZhou) | — | Python | ⭐ 1 |
+| [UltraMusicTestTool](https://github.com/Zhou1019-1/UltraMusicTestTool) | 无损音乐鉴别工具 V1（PySide6 桌面版，章鱼出品） | Python | ⭐ 1 |
+| [Squidward-Technic-Spek-S-](https://github.com/Zhou1019-1/Squidward-Technic-Spek-S-) | 章鱼频谱查看器：Spek 风格声学频谱分析，鉴别假无损 | Python | ⭐ 1 |
+| [Invincible-Squidward-Fusion-Edition-Analysis-Plugin](https://github.com/Zhou1019-1/Invincible-Squidward-Fusion-Edition-Analysis-Plugin) | AstrBot 流媒体聚合解析插件（融合版）：B站/抖音/快手/小红书等 12 平台 | Python | ⭐ 1 |
+| [PCM-DSDtoolNEW-byJackZhou](https://github.com/Zhou1019-1/PCM-DSDtoolNEW-byJackZhou) | PCM 转 DSD 转换器：WAV/FLAC/AIFF → DSF，支持 DSD64–DSD2048 | Python | ⭐ 1 |
 | [sound-effect-ADD-A-VALVE](https://github.com/Zhou1019-1/sound-effect-ADD-A-VALVE) | A Windows single-track valve-style audio editor with WAV, FLAC and MP3 support. | C++ | — |
-| [AM-Decryption-Downloader](https://github.com/Zhou1019-1/AM-Decryption-Downloader) | — | JavaScript | — |
-| [Easy-Song-Info-Match](https://github.com/Zhou1019-1/Easy-Song-Info-Match) | — | TypeScript | — |
-| [how-to-contact-with-me-](https://github.com/Zhou1019-1/how-to-contact-with-me-) | — | — | — |
-| [Sound-Field-Visualization](https://github.com/Zhou1019-1/Sound-Field-Visualization) | — | JavaScript | — |
-| [Invincible-Squidward-Presents-Spectrum-Painter](https://github.com/Zhou1019-1/Invincible-Squidward-Presents-Spectrum-Painter) | — | Python | — |
-| [OpenMusic-based](https://github.com/Zhou1019-1/OpenMusic-based) | — | — | — |
-| [Lossless-Audio-Authenticity-Checker](https://github.com/Zhou1019-1/Lossless-Audio-Authenticity-Checker) | — | Python | — |
-| [PCM-DSDtool-byJackZhou](https://github.com/Zhou1019-1/PCM-DSDtool-byJackZhou) | — | — | — |
-| [AnniePlayerPlusProVersion](https://github.com/Zhou1019-1/AnniePlayerPlusProVersion) | — | JavaScript | — |
+| [AM-Decryption-Downloader](https://github.com/Zhou1019-1/AM-Decryption-Downloader) | Apple Music 下载解密工具：ALAC/AAC/杜比全景声，本地解密 + 完整标签 | JavaScript | — |
+| [Easy-Song-Info-Match](https://github.com/Zhou1019-1/Easy-Song-Info-Match) | SongMatch：多来源歌曲信息自选匹配 + 批量标签管理 + 歌词补齐 | TypeScript | — |
+| [how-to-contact-with-me-](https://github.com/Zhou1019-1/how-to-contact-with-me-) | 联系我：真无损 HiFi 发烧俱乐部 QQ 群 1023637098 | — | — |
+| [Sound-Field-Visualization](https://github.com/Zhou1019-1/Sound-Field-Visualization) | 声场图鉴：17 种回放设备空间听感 3D 对比（HRTF 空间音频） | JavaScript | — |
+| [Invincible-Squidward-Presents-Spectrum-Painter](https://github.com/Zhou1019-1/Invincible-Squidward-Presents-Spectrum-Painter) | 频谱画家：把文字藏进 20kHz+ 超声频段，频谱可见耳朵不可闻 | Python | — |
+| [OpenMusic-based](https://github.com/Zhou1019-1/OpenMusic-based) | OpenMusic 多人实时点歌系统二次开发基座 | — | — |
+| [Lossless-Audio-Authenticity-Checker](https://github.com/Zhou1019-1/Lossless-Audio-Authenticity-Checker) | 无损音频检测器：离线分析音频本体，识别假无损/假 Hi-Res | Python | — |
+| [PCM-DSDtool-byJackZhou](https://github.com/Zhou1019-1/PCM-DSDtool-byJackZhou) | PCM 转 DSD 工具（旧版，新版见 PCM-DSDtoolNEW-byJackZhou） | — | — |
+| [AnniePlayerPlusProVersion](https://github.com/Zhou1019-1/AnniePlayerPlusProVersion) | 安妮播放器增强实验版 | JavaScript | — |
 
 <!-- REPOS:END -->
 
