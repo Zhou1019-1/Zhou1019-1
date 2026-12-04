@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🐙 章鱼科技 · 安妮播放器
+<img src="https://raw.githubusercontent.com/Zhou1019-1/Zhou1019-1/master/assets/banner.svg" alt="章鱼科技 · 安妮播放器" width="100%">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4A90C2&center=true&vCenter=true&width=680&lines=%E5%AE%89%E5%A6%AE%E6%92%AD%E6%94%BE%E5%99%A8%20Annie%20Player%20%E4%BD%9C%E8%80%85;Windows%20HiFi%20%E6%A1%8C%E9%9D%A2%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8;%E8%87%AA%E7%A0%94%20AnnieEngine%20%C2%B7%20WASAPI%20%2F%20ASIO%20%2F%20VST3;%E6%B4%9B%E9%9B%AA%E4%BA%94%E5%B9%B3%E5%8F%B0%20%2F%20Qobuz%20%2F%20Apple%20Music)](https://github.com/Zhou1019-1)
 
@@ -38,6 +38,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Zhou1019-1&theme=tokyonight&hide_border=true">
   <img height="165" src="https://streak-stats.demolab.com?user=Zhou1019-1&theme=default&hide_border=true">
+</picture>
+</div>
+
+## 🐍 贡献贪吃蛇
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Zhou1019-1/Zhou1019-1/output/github-contribution-grid-snake-dark.svg">
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/Zhou1019-1/Zhou1019-1/output/github-contribution-grid-snake.svg">
 </picture>
 </div>
 
