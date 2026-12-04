@@ -64,7 +64,23 @@
 
 <!-- REPOS:START -->
 
-（首次运行 Action 后自动填充）
+| 仓库 | 简介 | 语言 | Star |
+| --- | --- | --- | --- |
+| [spek-lossless-detector](https://github.com/Zhou1019-1/spek-lossless-detector) | Spek频谱图无损检测 | TypeScript | ⭐ 2 |
+| [UltraMusicTestTool](https://github.com/Zhou1019-1/UltraMusicTestTool) | — | Python | ⭐ 1 |
+| [Squidward-Technic-Spek-S-](https://github.com/Zhou1019-1/Squidward-Technic-Spek-S-) | — | Python | ⭐ 1 |
+| [Invincible-Squidward-Fusion-Edition-Analysis-Plugin](https://github.com/Zhou1019-1/Invincible-Squidward-Fusion-Edition-Analysis-Plugin) | — | Python | ⭐ 1 |
+| [PCM-DSDtoolNEW-byJackZhou](https://github.com/Zhou1019-1/PCM-DSDtoolNEW-byJackZhou) | — | Python | ⭐ 1 |
+| [sound-effect-ADD-A-VALVE](https://github.com/Zhou1019-1/sound-effect-ADD-A-VALVE) | A Windows single-track valve-style audio editor with WAV, FLAC and MP3 support. | C++ | — |
+| [AM-Decryption-Downloader](https://github.com/Zhou1019-1/AM-Decryption-Downloader) | — | JavaScript | — |
+| [Easy-Song-Info-Match](https://github.com/Zhou1019-1/Easy-Song-Info-Match) | — | TypeScript | — |
+| [how-to-contact-with-me-](https://github.com/Zhou1019-1/how-to-contact-with-me-) | — | — | — |
+| [Sound-Field-Visualization](https://github.com/Zhou1019-1/Sound-Field-Visualization) | — | JavaScript | — |
+| [Invincible-Squidward-Presents-Spectrum-Painter](https://github.com/Zhou1019-1/Invincible-Squidward-Presents-Spectrum-Painter) | — | Python | — |
+| [OpenMusic-based](https://github.com/Zhou1019-1/OpenMusic-based) | — | — | — |
+| [Lossless-Audio-Authenticity-Checker](https://github.com/Zhou1019-1/Lossless-Audio-Authenticity-Checker) | — | Python | — |
+| [PCM-DSDtool-byJackZhou](https://github.com/Zhou1019-1/PCM-DSDtool-byJackZhou) | — | — | — |
+| [AnniePlayerPlusProVersion](https://github.com/Zhou1019-1/AnniePlayerPlusProVersion) | — | JavaScript | — |
 
 <!-- REPOS:END -->
 
