@@ -14,7 +14,7 @@
 - 🎚️ 自研 **AnnieEngine** 音频引擎（.NET 9 独立进程）：WASAPI / ASIO 独占 / Bit-perfect / VST3
 - ☁️ 在线音源：洛雪五平台 / Qobuz / Apple Music（实验性）
 - 🎨 三套界面主题：Apple Music 风 / 粒子舞台 / 仿 FB2K
-- 💬 用户交流：QQ 群 912385038
+- 💬 用户交流：QQ 群 1023637098
 
 ## 🛠️ 技术栈
 
