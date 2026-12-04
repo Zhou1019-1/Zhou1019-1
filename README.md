@@ -92,6 +92,7 @@
 
 | 访客 Visitor | 日期 Date | 留言 Message |
 | --- | --- | --- |
+| ![avatar](https://avatars.githubusercontent.com/u/310391110?v=4&s=40) [@diangou3321](https://github.com/diangou3321) | 2026-12-04 | 到此二游 |
 | ![avatar](https://avatars.githubusercontent.com/u/218088858?u=49c8084af00fe8718d8b7110f46c6b254598a35e&v=4&s=40) [@Zhou1019-1](https://github.com/Zhou1019-1) | 2026-12-04 | 到此一游 |
 
 <!-- GUESTBOOK:END -->
