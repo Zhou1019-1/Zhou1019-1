@@ -90,9 +90,7 @@
 
 <!-- GUESTBOOK:START -->
 
-| 访客 Visitor | 日期 Date | 留言 Message |
-| --- | --- | --- |
-| ![avatar](https://avatars.githubusercontent.com/u/218088858?u=49c8084af00fe8718d8b7110f46c6b254598a35e&v=4&s=40) [@Zhou1019-1](https://github.com/Zhou1019-1) | 2026-12-04 | 测试留言：留言板全链路验证（稍后删除）\| Test message: guestbook E2E check (will be removed) |
+> 还没有留言，来抢沙发～ · No messages yet — be the first!
 
 <!-- GUESTBOOK:END -->
 
