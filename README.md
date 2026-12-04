@@ -1,22 +1,22 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Zhou1019-1/Zhou1019-1/master/assets/banner.svg" alt="章鱼科技 · 安妮播放器" width="100%">
+<img src="https://raw.githubusercontent.com/Zhou1019-1/Zhou1019-1/master/assets/banner.svg" alt="章鱼科技 · 安妮播放器 Annie Player" width="100%">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4A90C2&center=true&vCenter=true&width=680&lines=%E5%AE%89%E5%A6%AE%E6%92%AD%E6%94%BE%E5%99%A8%20Annie%20Player%20%E4%BD%9C%E8%80%85;Windows%20HiFi%20%E6%A1%8C%E9%9D%A2%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8;%E8%87%AA%E7%A0%94%20AnnieEngine%20%C2%B7%20WASAPI%20%2F%20ASIO%20%2F%20VST3;%E6%B4%9B%E9%9B%AA%E4%BA%94%E5%B9%B3%E5%8F%B0%20%2F%20Qobuz%20%2F%20Apple%20Music)](https://github.com/Zhou1019-1)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=4A90C2&center=true&vCenter=true&width=680&lines=%E5%AE%89%E5%A6%AE%E6%92%AD%E6%94%BE%E5%99%A8%20Annie%20Player%20%E4%BD%9C%E8%80%85%20Author;Windows%20HiFi%20%E6%A1%8C%E9%9D%A2%E9%9F%B3%E4%B9%90%E6%92%AD%E6%94%BE%E5%99%A8%20Desktop%20Player;%E8%87%AA%E7%A0%94%20AnnieEngine%20%C2%B7%20WASAPI%20%2F%20ASIO%20%2F%20VST3;%E6%B4%9B%E9%9B%AA%E4%BA%94%E5%B9%B3%E5%8F%B0%20%C2%B7%20Qobuz%20%C2%B7%20Apple%20Music)](https://github.com/Zhou1019-1)
 
 ![Profile Views](https://komarev.com/ghpvc/?username=Zhou1019-1&color=4a90c2&style=flat-square)
 
 </div>
 
-## 🎧 关于我
+## 🎧 关于我 · About Me
 
-- 🔭 主力开发 **[安妮播放器 Annie Player](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Windows)** —— Windows HiFi 桌面音乐播放器
-- 🎚️ 自研 **AnnieEngine** 音频引擎（.NET 9 独立进程）：WASAPI / ASIO 独占 / Bit-perfect / VST3
-- ☁️ 在线音源：洛雪五平台 / Qobuz / Apple Music（实验性）
-- 🎨 三套界面主题：Apple Music 风 / 粒子舞台 / 仿 FB2K
-- 💬 用户交流：QQ 群 1023637098
+- 🔭 主力开发 **[安妮播放器 Annie Player](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Windows)** —— Windows HiFi 桌面音乐播放器<br>Main developer of **Annie Player**, a Windows HiFi desktop music player
+- 🎚️ 自研 **AnnieEngine** 音频引擎（.NET 9 独立进程）：WASAPI / ASIO 独占 / Bit-perfect / VST3<br>Self-built **AnnieEngine** audio engine (.NET 9 standalone process): WASAPI / ASIO exclusive / Bit-perfect / VST3
+- ☁️ 在线音源：洛雪五平台 / Qobuz / Apple Music（实验性）<br>Online sources: LX 5 platforms / Qobuz / Apple Music (experimental)
+- 🎨 三套界面主题：Apple Music 风 / 粒子舞台 / 仿 FB2K<br>Three UI themes: Apple Music style / Particle Stage / FB2K-like
+- 💬 用户交流：QQ 群 1023637098<br>Community: QQ group 1023637098
 
-## 🛠️ 技术栈
+## 🛠️ 技术栈 · Tech Stack
 
 <div align="center">
 
@@ -24,7 +24,7 @@
 
 </div>
 
-## 📊 GitHub 统计
+## 📊 GitHub 统计 · GitHub Stats
 
 <div align="center">
 <picture>
@@ -41,7 +41,7 @@
 </picture>
 </div>
 
-## 🐍 贡献贪吃蛇
+## 🐍 贡献贪吃蛇 · Contribution Snake
 
 <div align="center">
 <picture>
@@ -50,17 +50,17 @@
 </picture>
 </div>
 
-## 🎵 安妮播放器 · 全平台矩阵
+## 🎵 全平台矩阵 · Annie Player Matrix
 
-| 平台 | 仓库 | 说明 |
+| 平台 Platform | 仓库 Repo | 说明 Description |
 | --- | --- | --- |
-| 🪟 **Windows（主仓）** | [AnniePlayer-LXversion-Windows](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Windows) | 主力开发仓：Electron + 自研 AnnieEngine，三套界面主题<br>![release](https://img.shields.io/github/v/release/Zhou1019-1/AnniePlayer-LXversion-Windows?style=flat-square&color=4a90c2) ![stars](https://img.shields.io/github/stars/Zhou1019-1/AnniePlayer-LXversion-Windows?style=flat-square) ![license](https://img.shields.io/github/license/Zhou1019-1/AnniePlayer-LXversion-Windows?style=flat-square) |
-| 🍎 macOS | [AnniePlayer-LXversion-macOS](https://github.com/Zhou1019-1/AnniePlayer-LXversion-macOS) | macOS 移植版（由 numb 独立移植并补充完成） |
-| 🍏 macOS Lite | [AnniePlayer-LXversion-macOS-Lite](https://github.com/Zhou1019-1/AnniePlayer-LXversion-macOS-Lite) | macOS 轻量版 |
-| 🤖 Android | [AnniePlayer-LXversion-Android](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Android) | 安卓移动版 |
-| 📱 iOS | [AnniePlayer-LXversion-IOS](https://github.com/Zhou1019-1/AnniePlayer-LXversion-IOS) | iOS 移动版 |
+| 🪟 **Windows（主仓 Main）** | [AnniePlayer-LXversion-Windows](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Windows) | 主力开发仓：Electron + 自研 AnnieEngine，三套界面主题<br>Main repo: Electron + self-built AnnieEngine, 3 UI themes<br>![release](https://img.shields.io/github/v/release/Zhou1019-1/AnniePlayer-LXversion-Windows?style=flat-square&color=4a90c2) ![stars](https://img.shields.io/github/stars/Zhou1019-1/AnniePlayer-LXversion-Windows?style=flat-square) ![license](https://img.shields.io/github/license/Zhou1019-1/AnniePlayer-LXversion-Windows?style=flat-square) |
+| 🍎 macOS | [AnniePlayer-LXversion-macOS](https://github.com/Zhou1019-1/AnniePlayer-LXversion-macOS) | macOS 移植版（由 numb 独立移植并补充完成）<br>macOS port (by numb) |
+| 🍏 macOS Lite | [AnniePlayer-LXversion-macOS-Lite](https://github.com/Zhou1019-1/AnniePlayer-LXversion-macOS-Lite) | macOS 轻量版<br>Lightweight macOS version |
+| 🤖 Android | [AnniePlayer-LXversion-Android](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Android) | 安卓移动版<br>Android mobile version |
+| 📱 iOS | [AnniePlayer-LXversion-IOS](https://github.com/Zhou1019-1/AnniePlayer-LXversion-IOS) | iOS 移动版<br>iOS mobile version |
 
-## 🧰 更多作品（全部公开仓库 · 每日自动更新）
+## 🧰 更多作品 · More Projects（每日自动更新 · Auto-updated daily）
 
 <!-- REPOS:START -->
 
@@ -80,17 +80,17 @@
 | [OpenMusic-based](https://github.com/Zhou1019-1/OpenMusic-based) | OpenMusic 多人实时点歌系统二次开发基座 | — | — |
 | [Lossless-Audio-Authenticity-Checker](https://github.com/Zhou1019-1/Lossless-Audio-Authenticity-Checker) | 无损音频检测器：离线分析音频本体，识别假无损/假 Hi-Res | Python | — |
 | [PCM-DSDtool-byJackZhou](https://github.com/Zhou1019-1/PCM-DSDtool-byJackZhou) | PCM 转 DSD 工具（旧版，新版见 PCM-DSDtoolNEW-byJackZhou） | — | — |
-| [AnniePlayerPlusProVersion](https://github.com/Zhou1019-1/AnniePlayerPlusProVersion) | 安妮播放器增强实验版 | JavaScript | — |
+| [AnniePlayerPlusProVersion](https://github.com/Zhou1019-1/AnniePlayerPlusProVersion) | 曾经的安妮播放器增强实验版，现已废弃 | JavaScript | — |
 
 <!-- REPOS:END -->
 
-## 🤝 参与共建
+## 🤝 参与共建 · Contributing
 
-- 🐛 Bug 反馈 / 💡 功能建议 → [Issues](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Windows/issues)
-- 🔀 PR 欢迎：五仓均采用 feature 分支 + PR 协作
+- 🐛 Bug 反馈 / 💡 功能建议 → [Issues](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Windows/issues)<br>Bug reports and feature requests are welcome
+- 🔀 PR 欢迎：五仓均采用 feature 分支 + PR 协作<br>PRs welcome: all five repos use feature-branch + PR workflow
 
 ---
 
 <div align="center">
-<sub>🐙 章鱼科技 · 用热爱做播放器</sub>
+<sub>🐙 章鱼科技 · 用热爱做播放器 · ZhangYu Tech, made with passion</sub>
 </div>

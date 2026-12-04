@@ -47,7 +47,7 @@ jobs:
               return `| [${r.name}](${r.html_url}) | ${desc} | ${lang} | ${stars} |`;
             });
             const table = [
-              '| 仓库 | 简介 | 语言 | Star |',
+              '| 仓库 Repo | 简介 Description | 语言 Lang | Star |',
               '| --- | --- | --- | --- |',
               ...rows,
             ].join('\n');
