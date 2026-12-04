@@ -1,0 +1,69 @@
+name: 更新全部仓库列表
+
+on:
+  schedule:
+    # 每天 UTC 16:23（北京时间 00:23），与贪吃蛇任务错开
+    - cron: "23 16 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const { data: repos } = await github.rest.repos.listForUser({
+              username: 'Zhou1019-1',
+              type: 'owner',
+              per_page: 100,
+              sort: 'pushed',
+            });
+            // 五仓在「全平台矩阵」区单独展示，profile 仓自身与占位测试仓不重复列出
+            const EXCLUDE = new Set([
+              'Zhou1019-1',
+              'AnniePlayer-LXversion-Windows',
+              'AnniePlayer-LXversion-macOS',
+              'AnniePlayer-LXversion-macOS-Lite',
+              'AnniePlayer-LXversion-Android',
+              'AnniePlayer-LXversion-IOS',
+              '-',
+            ]);
+            const list = repos
+              .filter(r => !EXCLUDE.has(r.name) && !r.fork && !r.archived)
+              .sort((a, b) =>
+                b.stargazers_count - a.stargazers_count ||
+                new Date(b.pushed_at) - new Date(a.pushed_at));
+            const rows = list.map(r => {
+              const desc = (r.description || '').replace(/\|/g, '\\|').replace(/\r?\n/g, ' ').trim() || '—';
+              const lang = r.language || '—';
+              const stars = r.stargazers_count > 0 ? `⭐ ${r.stargazers_count}` : '—';
+              return `| [${r.name}](${r.html_url}) | ${desc} | ${lang} | ${stars} |`;
+            });
+            const table = [
+              '| 仓库 | 简介 | 语言 | Star |',
+              '| --- | --- | --- | --- |',
+              ...rows,
+            ].join('\n');
+            const file = 'README.md';
+            const md = fs.readFileSync(file, 'utf8');
+            const START = '<!-- REPOS:START -->';
+            const END = '<!-- REPOS:END -->';
+            const re = new RegExp(START + '[\\s\\S]*?' + END);
+            if (!re.test(md)) throw new Error('README 缺少 REPOS 标记');
+            fs.writeFileSync(file, md.replace(re, START + '\n\n' + table + '\n\n' + END));
+            console.log(`已写入 ${rows.length} 个仓库`);
+
+      - name: 提交更新
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git diff --cached --quiet || git commit -m "chore: 更新全部仓库列表 [skip ci]"
+          git push

@@ -60,12 +60,13 @@
 | 🤖 Android | [AnniePlayer-LXversion-Android](https://github.com/Zhou1019-1/AnniePlayer-LXversion-Android) | 安卓移动版 |
 | 📱 iOS | [AnniePlayer-LXversion-IOS](https://github.com/Zhou1019-1/AnniePlayer-LXversion-IOS) | iOS 移动版 |
 
-## 🧰 更多作品
+## 🧰 更多作品（全部公开仓库 · 每日自动更新）
 
-- 🎚️ [spek-lossless-detector](https://github.com/Zhou1019-1/spek-lossless-detector) —— Spek 频谱图无损检测
-- 🎶 [openmusic](https://github.com/Zhou1019-1/openmusic) —— 多人实时在线点歌系统（三平台搜索点歌，队列/进度/歌词多端同步）
-- 🎛️ [sound-effect-ADD-A-VALVE](https://github.com/Zhou1019-1/sound-effect-ADD-A-VALVE) —— Windows 单轨阀门式音频编辑器（WAV/FLAC/MP3）
-- 🖼️ [shanling-lockscreenimage-generator](https://github.com/Zhou1019-1/shanling-lockscreenimage-generator) —— 山灵播放器锁屏图片在线裁剪工具
+<!-- REPOS:START -->
+
+（首次运行 Action 后自动填充）
+
+<!-- REPOS:END -->
 
 ## 🤝 参与共建
 
